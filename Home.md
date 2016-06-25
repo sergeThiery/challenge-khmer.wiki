@@ -1,7 +1,8 @@
-**Welcome to the challenge-khmer wiki!**
+# **Welcome to the challenge-khmer wiki!**
 
-This page describes the challenge Camerounais project. It is a project that consists of different application:
-* Ionic APP
-* Web APP 
-* Middle-Tier backend
-* Push Server
+### Revolutionize and digitalize the challenge camerounais.
+
+1. What is Challenge-khmer?
+2. What is good for?
+3. What design principles underlie challenge-khmer?
+4. How does challenge-khmer accomplish its goals?
